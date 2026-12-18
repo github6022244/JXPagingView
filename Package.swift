@@ -1,4 +1,4 @@
-// swift-tools-version:5.7
+// swift-tools-version: 5.9
 import PackageDescription
 
 let package = Package(
@@ -12,14 +12,24 @@ let package = Package(
             targets: ["JXPagingView"]
         )
     ],
+    dependencies: [
+        .package(path: "../JXCategoryView")
+    ],
     targets: [
         .target(
             name: "JXPagingView",
-            path: "JXPagingView/Classes/Source/JXPagingView",
+            dependencies: [
+                .product(name: "JXCategoryView", package: "JXCategoryView")
+            ],
+            path: "JXPagingView/Classes/Source/JXPagerView",
             resources: [
-                .copy("PrivacyInfo.xcprivacy")
+                .process("PrivacyInfo.xcprivacy")
+            ],
+            publicHeadersPath: "include",
+            cSettings: [
+                .headerSearchPath("include"),
+                .headerSearchPath("include/JXPagingView")
             ]
         )
-    ],
-    swiftLanguageVersions: [.v5, .v4_2]
+    ]
 )
