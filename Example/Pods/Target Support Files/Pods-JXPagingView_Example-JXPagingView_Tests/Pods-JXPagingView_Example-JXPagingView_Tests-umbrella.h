@@ -11,6 +11,6 @@
 #endif
 
 
-FOUNDATION_EXPORT double Pods_JXPagingView_TestsVersionNumber;
-FOUNDATION_EXPORT const unsigned char Pods_JXPagingView_TestsVersionString[];
+FOUNDATION_EXPORT double Pods_JXPagingView_Example_JXPagingView_TestsVersionNumber;
+FOUNDATION_EXPORT const unsigned char Pods_JXPagingView_Example_JXPagingView_TestsVersionString[];
 

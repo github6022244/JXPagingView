@@ -23,7 +23,8 @@
 		6003F5BC195388D20070C39A /* Tests.m in Sources */ = {isa = PBXBuildFile; fileRef = 6003F5BB195388D20070C39A /* Tests.m */; };
 		71719F9F1E33DC2100824A3D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 71719F9D1E33DC2100824A3D /* LaunchScreen.storyboard */; };
 		873B8AEB1B1F5CCA007FD442 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 873B8AEA1B1F5CCA007FD442 /* Main.storyboard */; };
-		B5A785808ED070E7B53F74D0 /* Pods_JXPagingView_Tests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C0A7432E4207539914FBF571 /* Pods_JXPagingView_Tests.framework */; };
+		A6729BD09101E00F36BF21D6 /* Pods_JXPagingView_Example_JXPagingView_Tests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 12388D41A097F749374F8326 /* Pods_JXPagingView_Example_JXPagingView_Tests.framework */; };
+		C686067730D4CC5800F9F3DD /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C686067630D4CC5800F9F3DD /* SceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -37,9 +38,11 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		12388D41A097F749374F8326 /* Pods_JXPagingView_Example_JXPagingView_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JXPagingView_Example_JXPagingView_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C7A50E1FBFA79CD547204A8 /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig"; path = "Target Support Files/Pods-JXPagingView_Example-JXPagingView_Tests/Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig"; sourceTree = "<group>"; };
 		30062391607A0B2321852C6D /* Pods-JXPagingView_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JXPagingView_Tests.release.xcconfig"; path = "Target Support Files/Pods-JXPagingView_Tests/Pods-JXPagingView_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		3A104F940B8B06E7BF64F274 /* Pods-JXPagingView_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JXPagingView_Tests.debug.xcconfig"; path = "Target Support Files/Pods-JXPagingView_Tests/Pods-JXPagingView_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		3C36F64043EF5D89BD4AF700 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; name = README.md; path = ../README.md; sourceTree = "<group>"; };
+		3C36F64043EF5D89BD4AF700 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
 		6003F58A195388D20070C39A /* JXPagingView_Example.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JXPagingView_Example.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		6003F58D195388D20070C39A /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		6003F58F195388D20070C39A /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
@@ -61,10 +64,12 @@
 		606FC2411953D9B200FFA9A0 /* Tests-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Tests-Prefix.pch"; sourceTree = "<group>"; };
 		71719F9E1E33DC2100824A3D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		873B8AEA1B1F5CCA007FD442 /* Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Main.storyboard; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		8E1D2B6F6275DFF1D6FBDB5A /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
+		8E1D2B6F6275DFF1D6FBDB5A /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 		AE17666278F8A254A4E6AF44 /* Pods_JXPagingView_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JXPagingView_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		C0A7432E4207539914FBF571 /* Pods_JXPagingView_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_JXPagingView_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		C49AEF15BAC6A0FF1DF49256 /* JXPagingView.podspec */ = {isa = PBXFileReference; includeInIndex = 1; name = JXPagingView.podspec; path = ../JXPagingView.podspec; sourceTree = "<group>"; };
+		C49AEF15BAC6A0FF1DF49256 /* JXPagingView.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = JXPagingView.podspec; path = ../JXPagingView.podspec; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		C686067530D4CC5800F9F3DD /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		C686067630D4CC5800F9F3DD /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		D3457D2BE41BCB946B1D0E4C /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig"; path = "Target Support Files/Pods-JXPagingView_Example-JXPagingView_Tests/Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig"; sourceTree = "<group>"; };
 		D642947F9A523F20E4A2D282 /* Pods-JXPagingView_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JXPagingView_Example.release.xcconfig"; path = "Target Support Files/Pods-JXPagingView_Example/Pods-JXPagingView_Example.release.xcconfig"; sourceTree = "<group>"; };
 		FDEC8A7499F4D21F64929574 /* Pods-JXPagingView_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-JXPagingView_Example.debug.xcconfig"; path = "Target Support Files/Pods-JXPagingView_Example/Pods-JXPagingView_Example.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -88,7 +93,7 @@
 				6003F5B0195388D20070C39A /* XCTest.framework in Frameworks */,
 				6003F5B2195388D20070C39A /* UIKit.framework in Frameworks */,
 				6003F5B1195388D20070C39A /* Foundation.framework in Frameworks */,
-				B5A785808ED070E7B53F74D0 /* Pods_JXPagingView_Tests.framework in Frameworks */,
+				A6729BD09101E00F36BF21D6 /* Pods_JXPagingView_Example_JXPagingView_Tests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -124,7 +129,7 @@
 				6003F591195388D20070C39A /* UIKit.framework */,
 				6003F5AF195388D20070C39A /* XCTest.framework */,
 				AE17666278F8A254A4E6AF44 /* Pods_JXPagingView_Example.framework */,
-				C0A7432E4207539914FBF571 /* Pods_JXPagingView_Tests.framework */,
+				12388D41A097F749374F8326 /* Pods_JXPagingView_Example_JXPagingView_Tests.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -140,6 +145,8 @@
 				71719F9D1E33DC2100824A3D /* LaunchScreen.storyboard */,
 				6003F5A8195388D20070C39A /* Images.xcassets */,
 				6003F594195388D20070C39A /* Supporting Files */,
+				C686067530D4CC5800F9F3DD /* SceneDelegate.h */,
+				C686067630D4CC5800F9F3DD /* SceneDelegate.m */,
 			);
 			name = "Example for JXPagingView";
 			path = JXPagingView;
@@ -192,8 +199,9 @@
 				D642947F9A523F20E4A2D282 /* Pods-JXPagingView_Example.release.xcconfig */,
 				3A104F940B8B06E7BF64F274 /* Pods-JXPagingView_Tests.debug.xcconfig */,
 				30062391607A0B2321852C6D /* Pods-JXPagingView_Tests.release.xcconfig */,
+				1C7A50E1FBFA79CD547204A8 /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */,
+				D3457D2BE41BCB946B1D0E4C /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -227,6 +235,7 @@
 				6003F5AA195388D20070C39A /* Sources */,
 				6003F5AB195388D20070C39A /* Frameworks */,
 				6003F5AC195388D20070C39A /* Resources */,
+				F21B223E718CECA8C15BFDBB /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -248,6 +257,9 @@
 				LastUpgradeCheck = 0720;
 				ORGANIZATIONNAME = github6022244;
 				TargetAttributes = {
+					6003F589195388D20070C39A = {
+						DevelopmentTeam = T2F27PSC94;
+					};
 					6003F5AD195388D20070C39A = {
 						TestTargetID = 6003F589195388D20070C39A;
 					};
@@ -258,6 +270,7 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 				Base,
 			);
@@ -310,7 +323,7 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-JXPagingView_Tests-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-JXPagingView_Example-JXPagingView_Tests-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -357,6 +370,24 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
+		F21B223E718CECA8C15BFDBB /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-JXPagingView_Example-JXPagingView_Tests/Pods-JXPagingView_Example-JXPagingView_Tests-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/JXPagingView/JXPagingView.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/JXPagingView.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-JXPagingView_Example-JXPagingView_Tests/Pods-JXPagingView_Example-JXPagingView_Tests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -367,6 +398,7 @@
 				6003F59E195388D20070C39A /* GGAppDelegate.m in Sources */,
 				6003F5A7195388D20070C39A /* GGViewController.m in Sources */,
 				6003F59A195388D20070C39A /* main.m in Sources */,
+				C686067730D4CC5800F9F3DD /* SceneDelegate.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -494,11 +526,14 @@
 			baseConfigurationReference = FDEC8A7499F4D21F64929574 /* Pods-JXPagingView_Example.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = T2F27PSC94;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "JXPagingView/JXPagingView-Prefix.pch";
 				INFOPLIST_FILE = "JXPagingView/JXPagingView-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.${PRODUCT_NAME:rfc1034identifier}";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = "org.cocoapods.demo.JXPagingView-Example.ggtest";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
 				WRAPPER_EXTENSION = app;
@@ -510,11 +545,14 @@
 			baseConfigurationReference = D642947F9A523F20E4A2D282 /* Pods-JXPagingView_Example.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = T2F27PSC94;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "JXPagingView/JXPagingView-Prefix.pch";
 				INFOPLIST_FILE = "JXPagingView/JXPagingView-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.${PRODUCT_NAME:rfc1034identifier}";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = "org.cocoapods.demo.JXPagingView-Example.ggtest";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_VERSION = 4.0;
 				WRAPPER_EXTENSION = app;
@@ -523,7 +561,7 @@
 		};
 		6003F5C3195388D20070C39A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3A104F940B8B06E7BF64F274 /* Pods-JXPagingView_Tests.debug.xcconfig */;
+			baseConfigurationReference = 1C7A50E1FBFA79CD547204A8 /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				FRAMEWORK_SEARCH_PATHS = (
@@ -548,7 +586,7 @@
 		};
 		6003F5C4195388D20070C39A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 30062391607A0B2321852C6D /* Pods-JXPagingView_Tests.release.xcconfig */;
+			baseConfigurationReference = D3457D2BE41BCB946B1D0E4C /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				FRAMEWORK_SEARCH_PATHS = (

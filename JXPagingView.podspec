@@ -1,42 +1,33 @@
-#
-# Be sure to run `pod lib lint JXPagingView.podspec' to ensure this is a
-# valid spec before submitting.
-#
-# Any lines starting with a # are optional, but their use is encouraged
-# To learn more about a Podspec see https://guides.cocoapods.org/syntax/podspec.html
-#
-
 Pod::Spec.new do |s|
   s.name             = 'JXPagingView'
-  s.version          = '0.1.0'
-  s.summary          = 'A reusable pod library'
-
-# This description is used to generate tags and improve search results.
-#   * Think: What does it do? Why did you write it? What is the focus?
-#   * Try to keep it short, snappy and to the point.
-#   * Write the description between the DESC delimiters below.
-#   * Finally, don't worry about the indent, CocoaPods strips it!
-
+  s.version          = '2.1.3'
+  s.summary          = 'GGPodSpecs 上的 JXPagingView'
   s.description      = <<-DESC
-TODO: Add long description of the pod here.
+GGPodSpecs 上的 JXPagingView,原仓库地址:https://github.com/pujiaxin33/JXPagingView
                        DESC
 
   s.homepage         = 'https://github.com/github6022244/JXPagingView.git'
-  # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'github6022244' => '1563084860@qq.com' }
   s.source           = { :git => 'https://github.com/github6022244/JXPagingView.git', :tag => s.version.to_s }
-  # s.social_media_url = 'https://twitter.com/<TWITTER_USERNAME>'
 
-  s.ios.deployment_target = '10.0'
+  s.ios.deployment_target = '15.0'
+  s.swift_versions   = ['4.2', '5.0']
+  s.requires_arc     = true
 
-  s.source_files = 'JXPagingView/Classes/**/*'
+  # 不设 default_subspecs 时，CocoaPods 默认会安装所有 subspec
+  # 如需指定默认只装某个，可取消下面这行注释
+  # s.default_subspecs = 'Paging'
   
-  # s.resource_bundles = {
-  #   'JXPagingView' => ['JXPagingView/Assets/*.png']
-  # }
+  s.resource_bundles = {
+    'JXPagingView' => ['JXPagingView/Classes/Source/PrivacyInfo.xcprivacy']
+  }
 
-  # s.public_header_files = 'Pod/Classes/**/*.h'
-  # s.frameworks = 'UIKit', 'MapKit'
-  # s.dependency 'AFNetworking', '~> 2.3'
+  s.subspec 'Pager' do |pager|
+    pager.source_files = 'JXPagingView/Classes/Source/JXPagerView/**/*.{h,m}'
+  end
+
+  s.subspec 'Paging' do |paging|
+    paging.source_files = 'JXPagingView/Classes/Source/JXPagingView/**/*.swift'
+  end
 end

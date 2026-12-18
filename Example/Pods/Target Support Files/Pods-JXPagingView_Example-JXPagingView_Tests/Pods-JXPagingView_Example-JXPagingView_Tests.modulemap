@@ -1,0 +1,6 @@
+framework module Pods_JXPagingView_Example_JXPagingView_Tests {
+  umbrella header "Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

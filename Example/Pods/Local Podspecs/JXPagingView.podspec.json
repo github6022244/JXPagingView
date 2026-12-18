@@ -1,9 +1,9 @@
 {
   "name": "JXPagingView",
   "version": "0.1.0",
-  "summary": "A short description of JXPagingView.",
-  "description": "TODO: Add long description of the pod here.",
-  "homepage": "https://github.com/github6022244/JXPagingView",
+  "summary": "GGPodSpecs 上的 JXPagingView",
+  "description": "GGPodSpecs 上的 JXPagingView,原仓库地址:https://github.com/pujiaxin33/JXPagingView",
+  "homepage": "https://github.com/github6022244/JXPagingView.git",
   "license": {
     "type": "MIT",
     "file": "LICENSE"
@@ -16,7 +16,27 @@
     "tag": "0.1.0"
   },
   "platforms": {
-    "ios": "10.0"
+    "ios": "15.0"
   },
-  "source_files": "JXPagingView/Classes/**/*"
+  "swift_versions": [
+    "4.2",
+    "5.0"
+  ],
+  "requires_arc": true,
+  "resource_bundles": {
+    "JXPagingView": [
+      "JXPagingView/Classes/Source/PrivacyInfo.xcprivacy"
+    ]
+  },
+  "subspecs": [
+    {
+      "name": "Pager",
+      "source_files": "JXPagingView/Classes/Source/JXPagerView/**/*.{h,m}"
+    },
+    {
+      "name": "Paging",
+      "source_files": "JXPagingView/Classes/Source/JXPagingView/**/*.swift"
+    }
+  ],
+  "swift_version": "5.0"
 }

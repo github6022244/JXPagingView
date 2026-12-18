@@ -1,13 +1,16 @@
 use_frameworks!
 
-platform :ios, '10.0'
+platform :ios, '15.0'
 
 target 'JXPagingView_Example' do
+  # 默认安装全部 subspec（Pager + Paging）
   pod 'JXPagingView', :path => '../'
 
-  target 'JXPagingView_Tests' do
-    inherit! :search_paths
+  # 如果只想测某一个子模块，改用下面任意一行：
+  # pod 'JXPagingView/Pager', :path => '../'
+  # pod 'JXPagingView/Paging', :path => '../'
 
-    
+  target 'JXPagingView_Tests' do
+    inherit! :complete   # 测试 target 需要完整继承 pod 依赖才能 import
   end
 end
