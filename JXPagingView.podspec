@@ -27,7 +27,8 @@ GGPodSpecs 上的 JXPagingView,原仓库地址:https://github.com/pujiaxin33/JXP
     pager.source_files = 'JXPagingView/Classes/Source/JXPagerView/**/*.{h,m}'
   end
 
-  s.subspec 'Paging' do |paging|
-    paging.source_files = 'JXPagingView/Classes/Source/JXPagingView/**/*.swift'
-  end
+  # swift 版,已移除
+#  s.subspec 'Paging' do |paging|
+#    paging.source_files = 'JXPagingView/Classes/Source/JXPagingView/**/*.swift'
+#  end
 end
