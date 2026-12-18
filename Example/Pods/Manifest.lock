@@ -1,0 +1,16 @@
+PODS:
+  - JXPagingView (0.1.0)
+
+DEPENDENCIES:
+  - JXPagingView (from `../`)
+
+EXTERNAL SOURCES:
+  JXPagingView:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  JXPagingView: e65c2accdfde19d32e1f34a90a43da067f895be9
+
+PODFILE CHECKSUM: a90830b77d46bf824c281aaea714353648c1432a
+
+COCOAPODS: 1.17.0
