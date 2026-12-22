@@ -12,14 +12,13 @@ let package = Package(
             targets: ["JXPagingView"]
         )
     ],
+    // 无任何外部依赖
     dependencies: [
-        .package(path: "../JXCategoryView")
     ],
     targets: [
         .target(
             name: "JXPagingView",
             dependencies: [
-                .product(name: "JXCategoryView", package: "JXCategoryView")
             ],
             path: "JXPagingView/Classes/Source",
             resources: [
