@@ -6,105 +6,84 @@
 	objectVersion = 46;
 	objects = {
 
+/* Begin PBXAggregateTarget section */
+		C4E1020AF425614337737213AA26DBD5 /* JXPagingView */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 57A18420EBC4E1AA6AB2329F2889AE8F /* Build configuration list for PBXAggregateTarget "JXPagingView" */;
+			buildPhases = (
+			);
+			dependencies = (
+				DB2629B6493CE53718FBAB12C775BA1F /* PBXTargetDependency */,
+			);
+			name = JXPagingView;
+		};
+/* End PBXAggregateTarget section */
+
 /* Begin PBXBuildFile section */
-		0095228E324B503A9644BFD6AD30C96F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
-		210FEC61FCF91CC4839A443DAD5C7AAF /* JXRTLFlowLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = C8898F3A9F69709D14EC286DD4FF8122 /* JXRTLFlowLayout.m */; };
-		2763FA6606C5FBE48C7840AD4D465213 /* JXPagerSmoothView.m in Sources */ = {isa = PBXBuildFile; fileRef = 9D5B5783716855443A0AF4A58CDC86FE /* JXPagerSmoothView.m */; };
-		2F4C7420616D872D94522309624BD61E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EB42D3951CC2C908ABE3F12CFF1C46C1 /* PrivacyInfo.xcprivacy */; };
-		3232DBBA8C8EA5A77660CC201D8B9F8D /* JXPagerMainTableView.m in Sources */ = {isa = PBXBuildFile; fileRef = 4E6095080CE6C0E17B0806651A60666B /* JXPagerMainTableView.m */; };
-		48B43C3127F9CC534447D10288E6DE90 /* Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8D77C0AE929A336F5B0639444DFC1719 /* Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m */; };
-		4C097506CCC0EF621B19CFFA57AAFE85 /* JXPagerListContainerView.m in Sources */ = {isa = PBXBuildFile; fileRef = 0D74B4698D690EAAD719569C17924A1C /* JXPagerListContainerView.m */; };
-		569EC95E6C74C054B7B7F68179ADA7A4 /* JXPagingView-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 5EDBF174DF60FEE185D202329A68F563 /* JXPagingView-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		5EC3F585143AFE3563BC00A944931575 /* JXRTLFlowLayout.h in Headers */ = {isa = PBXBuildFile; fileRef = CF9D3016DAA391678BAC1FFC8F0638D0 /* JXRTLFlowLayout.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		6C4DF8C12BAC6323CA61FB79E77C4F87 /* JXPagerView.m in Sources */ = {isa = PBXBuildFile; fileRef = E3816D0218A194D4E9CAA9841FC6C5AD /* JXPagerView.m */; };
-		96F25053834B0C7523598CA45BE4FA7F /* JXPagerListContainerView.h in Headers */ = {isa = PBXBuildFile; fileRef = 90CB74C14FAA43A0E91AE62885171919 /* JXPagerListContainerView.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		48B43C3127F9CC534447D10288E6DE90 /* Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2765B041A284E1A3878A4B357ACAFDB6 /* Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m */; };
+		7CB4FAE15547683CFA4C4614DCAE733C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D99ECC9CB75ACAE5233895183AA3AC9A /* PrivacyInfo.xcprivacy */; };
 		9925E81D6C14B93F656C566065CD3D8F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
-		9928300D529DF1AB079489C8AC181F36 /* JXPagerListRefreshView.h in Headers */ = {isa = PBXBuildFile; fileRef = 3FC2ADD89F71D5D5A8CD4C83F0022AA7 /* JXPagerListRefreshView.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		A27AE9F780B0BC0F1A24B2A1F0490962 /* JXPagerListRefreshView.m in Sources */ = {isa = PBXBuildFile; fileRef = 057F5962CF352EAEA3D8EBA2540F3EAB /* JXPagerListRefreshView.m */; };
-		A585104628F537DC7B55E19963CFB637 /* JXPagerSmoothView.h in Headers */ = {isa = PBXBuildFile; fileRef = 6478F4D62030FC4791EA4DCC3B7DC05E /* JXPagerSmoothView.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		B0E35CAF70A05E2255FD357D748180AF /* JXPagingView-JXPagingView in Resources */ = {isa = PBXBuildFile; fileRef = 7EB20B4E68CCB69F85E7D08B7F8463D6 /* JXPagingView-JXPagingView */; };
-		B3CCB2289F63AC048E027A98DEC84D97 /* JXPagerView.h in Headers */ = {isa = PBXBuildFile; fileRef = 9AFB310BF8853311F17A2BC7E24E4CFE /* JXPagerView.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		BC57D2F1091E7088E328D166A3AE76B5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
-		C3AE32C956475B8EC5FB1AAA9CCE4F1C /* Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1F3470CF2410EA9BDB98A7C1CBFCBBF6 /* Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		CB0F09CA412EF1085147A97297E527FC /* JXPagingView-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B8BAAF86DA04EA8648B09BE1B50BA459 /* JXPagingView-dummy.m */; };
-		EA942EB55A3ABEECB64F014B293C2416 /* JXPagerMainTableView.h in Headers */ = {isa = PBXBuildFile; fileRef = DBE91362C74AAA02D16EAA136EDAC5DE /* JXPagerMainTableView.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		EF5DE8E4C2648826D63F378E20BA4DC7 /* Pods-JXPagingView_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = FF32520115F50868F38E7D62FC048DC5 /* Pods-JXPagingView_Example-dummy.m */; };
-		FB70409988E0A2FF22A5B623CEA3BE50 /* Pods-JXPagingView_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3D686DBF273AABEA045528AF8D0E59B5 /* Pods-JXPagingView_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C3AE32C956475B8EC5FB1AAA9CCE4F1C /* Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B607C904531BAD9C7422774C717C1360 /* Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EF5DE8E4C2648826D63F378E20BA4DC7 /* Pods-JXPagingView_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = EA3B9AC3B24C3C9BDE4813E39F12D68C /* Pods-JXPagingView_Example-dummy.m */; };
+		FB70409988E0A2FF22A5B623CEA3BE50 /* Pods-JXPagingView_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 496E0382B0A14F2F2D613259BCF12D3D /* Pods-JXPagingView_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		6B32FFD8563053F8F5D959E69F10E740 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = C4E1020AF425614337737213AA26DBD5;
-			remoteInfo = JXPagingView;
-		};
-		B17CD0085D263846472B09DCE2D45B76 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = C4E1020AF425614337737213AA26DBD5;
-			remoteInfo = JXPagingView;
-		};
-		F239C4476D08855710726E4FE91CF8A9 /* PBXContainerItemProxy */ = {
+		0B3BA191F49C326401A5EF82D3E34B53 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = B2B2AD5303610D8EBEA025B2660C8EC5;
 			remoteInfo = "JXPagingView-JXPagingView";
 		};
+		C6662C956F9FF24CC095B91E434BECB7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4E1020AF425614337737213AA26DBD5;
+			remoteInfo = JXPagingView;
+		};
+		C74BB1B3C9B6CBEEE15858DF01F4A56B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C4E1020AF425614337737213AA26DBD5;
+			remoteInfo = JXPagingView;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		057F5962CF352EAEA3D8EBA2540F3EAB /* JXPagerListRefreshView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = JXPagerListRefreshView.m; path = JXPagingView/Classes/Source/JXPagerView/JXPagerListRefreshView.m; sourceTree = "<group>"; };
-		080C283A58354FC825EBA46A7F18CAAA /* Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
-		08E78C9D86962807CD0DFCC5D6022AD1 /* Pods-JXPagingView_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JXPagingView_Example.release.xcconfig"; sourceTree = "<group>"; };
-		0D74B4698D690EAAD719569C17924A1C /* JXPagerListContainerView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = JXPagerListContainerView.m; path = JXPagingView/Classes/Source/JXPagerView/JXPagerListContainerView.m; sourceTree = "<group>"; };
-		0EC506F7C289B450A8376E90A6C3149B /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		14A37CC62D000BF54B7CBC72D95D42BB /* JXPagingView.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = JXPagingView.debug.xcconfig; sourceTree = "<group>"; };
-		1F3470CF2410EA9BDB98A7C1CBFCBBF6 /* Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h"; sourceTree = "<group>"; };
-		2487F959D7E48B722AAC00DC0BA48930 /* Pods-JXPagingView_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JXPagingView_Example-Info.plist"; sourceTree = "<group>"; };
+		0CA3A92524DE28C1C61F7C39DF6F8987 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		2765B041A284E1A3878A4B357ACAFDB6 /* Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m"; sourceTree = "<group>"; };
 		2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		2DF89008C8A5463C7C3673EC3F503077 /* Pods-JXPagingView_Example-JXPagingView_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-JXPagingView_Example-JXPagingView_Tests.modulemap"; sourceTree = "<group>"; };
-		2F4A1CCB21DB7EA5A2ACEB11E374FBCA /* JXPagingView */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = JXPagingView; path = JXPagingView.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		2FEA19F8FC165CC9026857798B747349 /* Pods-JXPagingView_Example-JXPagingView_Tests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-JXPagingView_Example-JXPagingView_Tests-frameworks.sh"; sourceTree = "<group>"; };
-		34A648012329652074C2AEE61F1D2566 /* Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
-		3D686DBF273AABEA045528AF8D0E59B5 /* Pods-JXPagingView_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-JXPagingView_Example-umbrella.h"; sourceTree = "<group>"; };
-		3FC2ADD89F71D5D5A8CD4C83F0022AA7 /* JXPagerListRefreshView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = JXPagerListRefreshView.h; sourceTree = "<group>"; };
-		4E4F24C0734EB4F2BE90533CC8A878EB /* ResourceBundle-JXPagingView-JXPagingView-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-JXPagingView-JXPagingView-Info.plist"; sourceTree = "<group>"; };
-		4E6095080CE6C0E17B0806651A60666B /* JXPagerMainTableView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = JXPagerMainTableView.m; path = JXPagingView/Classes/Source/JXPagerView/JXPagerMainTableView.m; sourceTree = "<group>"; };
-		5EDBF174DF60FEE185D202329A68F563 /* JXPagingView-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "JXPagingView-umbrella.h"; sourceTree = "<group>"; };
-		6478F4D62030FC4791EA4DCC3B7DC05E /* JXPagerSmoothView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = JXPagerSmoothView.h; sourceTree = "<group>"; };
-		6ED2FAC035624833E4EA8AFEA4F51F5E /* Pods-JXPagingView_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JXPagingView_Example.debug.xcconfig"; sourceTree = "<group>"; };
-		72D1FF4B93C7B9713C81F6A6A5B6796B /* JXPagingView-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "JXPagingView-prefix.pch"; sourceTree = "<group>"; };
+		30064883EA00551EE7BBDA4C43F09A91 /* JXPagingView.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = JXPagingView.debug.xcconfig; sourceTree = "<group>"; };
+		3A1C10A923210E2792EE0045174CC1FD /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		496E0382B0A14F2F2D613259BCF12D3D /* Pods-JXPagingView_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-JXPagingView_Example-umbrella.h"; sourceTree = "<group>"; };
+		4994199C7A92765F3A7B46B440C1D4E5 /* Pods-JXPagingView_Example-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-JXPagingView_Example-resources.sh"; sourceTree = "<group>"; };
+		528F0708E9E7EE8A8914BC4542E9E46B /* Pods-JXPagingView_Example-JXPagingView_Tests-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-JXPagingView_Example-JXPagingView_Tests-resources.sh"; sourceTree = "<group>"; };
+		5782190C9BE9C02AD564610FD1809E52 /* Pods-JXPagingView_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JXPagingView_Example.release.xcconfig"; sourceTree = "<group>"; };
+		5E796A4FAC10EBF447A9D82850519A2D /* Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		679B598BA156262155264183F8979FE8 /* JXPagingView.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = JXPagingView.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		763A74816707F1F853CB2EEB5D5C1668 /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		7ACC95401EABAED5A6694969B3DEA70B /* Pods-JXPagingView_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-JXPagingView_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		7D99E1A4AFC84A4944CBF5C0E4F6CEB2 /* JXPagingView.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = JXPagingView.release.xcconfig; sourceTree = "<group>"; };
 		7EB20B4E68CCB69F85E7D08B7F8463D6 /* JXPagingView-JXPagingView */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "JXPagingView-JXPagingView"; path = JXPagingView.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
-		87BD1AD05871A96A1CF90C49FBCA2DD0 /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig"; sourceTree = "<group>"; };
-		8C31C02F55EFABEFE44A4454804D5CCC /* JXPagingView.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = JXPagingView.release.xcconfig; sourceTree = "<group>"; };
-		8D77C0AE929A336F5B0639444DFC1719 /* Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m"; sourceTree = "<group>"; };
-		8F1AF153133A27EC334AA31A75DB205C /* Pods-JXPagingView_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-JXPagingView_Example.modulemap"; sourceTree = "<group>"; };
-		90CB74C14FAA43A0E91AE62885171919 /* JXPagerListContainerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = JXPagerListContainerView.h; sourceTree = "<group>"; };
-		9AFB310BF8853311F17A2BC7E24E4CFE /* JXPagerView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = JXPagerView.h; sourceTree = "<group>"; };
-		9D5B5783716855443A0AF4A58CDC86FE /* JXPagerSmoothView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = JXPagerSmoothView.m; path = JXPagingView/Classes/Source/JXPagerView/JXPagerSmoothView.m; sourceTree = "<group>"; };
+		875328F4360DC5C7EAC152BEA308FF01 /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		95561E113CCD3D8BCCFC01E7BAFD695B /* Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9DD856CBD993C3DD003F81B7BBF66C07 /* Pods-JXPagingView_Example-JXPagingView_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JXPagingView_Example-JXPagingView_Tests-Info.plist"; sourceTree = "<group>"; };
 		9EBAB1D84E79EE88D210E505337CE27C /* Pods-JXPagingView_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-JXPagingView_Example"; path = Pods_JXPagingView_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		A555CAFF168247B880EB7F6D5B58FBD7 /* JXPagingView.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = JXPagingView.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		A89BEDFF30D0D5B4F9F23601BD460137 /* Pods-JXPagingView_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-JXPagingView_Example-frameworks.sh"; sourceTree = "<group>"; };
-		B4ED01F4A1B40CC780B465D8FBFF4C68 /* Pods-JXPagingView_Example-JXPagingView_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JXPagingView_Example-JXPagingView_Tests-Info.plist"; sourceTree = "<group>"; };
-		B58D2F503972676EB36B8D6EFF900E85 /* Pods-JXPagingView_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JXPagingView_Example-acknowledgements.plist"; sourceTree = "<group>"; };
-		B8BAAF86DA04EA8648B09BE1B50BA459 /* JXPagingView-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "JXPagingView-dummy.m"; sourceTree = "<group>"; };
-		C2ACCED6B0AFB2F3015236EF7E36033F /* JXPagingView-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "JXPagingView-Info.plist"; sourceTree = "<group>"; };
-		C658D004C695213DBBF98397ED595EDE /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
-		C7199574E0EAF8D2EED938F02750FBD7 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
-		C8898F3A9F69709D14EC286DD4FF8122 /* JXRTLFlowLayout.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = JXRTLFlowLayout.m; path = JXPagingView/Classes/Source/JXPagerView/JXRTLFlowLayout.m; sourceTree = "<group>"; };
-		CF9D3016DAA391678BAC1FFC8F0638D0 /* JXRTLFlowLayout.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = JXRTLFlowLayout.h; sourceTree = "<group>"; };
-		D75CD5FCD96A3E2097FE7BFCE212D9AC /* JXPagingView.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = JXPagingView.modulemap; sourceTree = "<group>"; };
-		DBE91362C74AAA02D16EAA136EDAC5DE /* JXPagerMainTableView.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = JXPagerMainTableView.h; sourceTree = "<group>"; };
-		E3816D0218A194D4E9CAA9841FC6C5AD /* JXPagerView.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = JXPagerView.m; path = JXPagingView/Classes/Source/JXPagerView/JXPagerView.m; sourceTree = "<group>"; };
-		EB42D3951CC2C908ABE3F12CFF1C46C1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = JXPagingView/Classes/Source/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A4EA98D816B7FA0402E4FFA471120F24 /* Pods-JXPagingView_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JXPagingView_Example-Info.plist"; sourceTree = "<group>"; };
+		A8C9D8E7F929DB383A614B737E3F473C /* Pods-JXPagingView_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-JXPagingView_Example.modulemap"; sourceTree = "<group>"; };
+		B3E84E59B945A4157A2585CEFF75F6ED /* Pods-JXPagingView_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-JXPagingView_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		B607C904531BAD9C7422774C717C1360 /* Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h"; sourceTree = "<group>"; };
+		D99ECC9CB75ACAE5233895183AA3AC9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = JXPagingView/Classes/Source/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E03320D036F2B0594069708B7634FC4E /* ResourceBundle-JXPagingView-JXPagingView-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-JXPagingView-JXPagingView-Info.plist"; sourceTree = "<group>"; };
+		E08242809128B1CF8CB24BEF64CF36DE /* Pods-JXPagingView_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-JXPagingView_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		EA3B9AC3B24C3C9BDE4813E39F12D68C /* Pods-JXPagingView_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-JXPagingView_Example-dummy.m"; sourceTree = "<group>"; };
 		EB715C780442D923953CC586A4E0D175 /* Pods-JXPagingView_Example-JXPagingView_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-JXPagingView_Example-JXPagingView_Tests"; path = Pods_JXPagingView_Example_JXPagingView_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		EFB20CCE768593A6384ABB4E08D48F8D /* Pods-JXPagingView_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-JXPagingView_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
-		FF32520115F50868F38E7D62FC048DC5 /* Pods-JXPagingView_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-JXPagingView_Example-dummy.m"; sourceTree = "<group>"; };
+		F76835049007CC5B229D833C18C0E7F1 /* Pods-JXPagingView_Example-JXPagingView_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-JXPagingView_Example-JXPagingView_Tests.modulemap"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -116,26 +95,18 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		42B489979F1985568CB2141ACFB447CA /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0095228E324B503A9644BFD6AD30C96F /* Foundation.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8852935D59483F0A20CE85EFE967BDC3 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		C2C72A62762D0AAFD38A6DA0093F18FF /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				9925E81D6C14B93F656C566065CD3D8F /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5336F36F391D6C86607377CC5D84B24 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -145,16 +116,34 @@
 		2A11A94F387F1B04B52FD221222FB436 /* Targets Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				4CB0BF6DD64C6B7E1375A9C488942CA7 /* Pods-JXPagingView_Example */,
-				B78CA18C5FE01F111741BCD511235E6F /* Pods-JXPagingView_Example-JXPagingView_Tests */,
+				FA61FCD6CE62BF9566010971962F5E0D /* Pods-JXPagingView_Example */,
+				E995A544E78C51908918712FCB6A663C /* Pods-JXPagingView_Example-JXPagingView_Tests */,
 			);
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		2C87A0999BD021880663C74D9E9CE8B7 /* Products */ = {
+		3CA85D2A84A56C141236CE05C83B4B99 /* Development Pods */ = {
 			isa = PBXGroup;
 			children = (
-				2F4A1CCB21DB7EA5A2ACEB11E374FBCA /* JXPagingView */,
+				9DEF5DC43F7BFE12D8002E727A096C40 /* JXPagingView */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		4D620C98830CC201C1001914C12A242F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				30064883EA00551EE7BBDA4C43F09A91 /* JXPagingView.debug.xcconfig */,
+				7D99E1A4AFC84A4944CBF5C0E4F6CEB2 /* JXPagingView.release.xcconfig */,
+				E03320D036F2B0594069708B7634FC4E /* ResourceBundle-JXPagingView-JXPagingView-Info.plist */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/JXPagingView";
+			sourceTree = "<group>";
+		};
+		64353DA90E834FE7CFEA84AF26AF7A16 /* Products */ = {
+			isa = PBXGroup;
+			children = (
 				7EB20B4E68CCB69F85E7D08B7F8463D6 /* JXPagingView-JXPagingView */,
 				9EBAB1D84E79EE88D210E505337CE27C /* Pods-JXPagingView_Example */,
 				EB715C780442D923953CC586A4E0D175 /* Pods-JXPagingView_Example-JXPagingView_Tests */,
@@ -162,21 +151,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		4CB0BF6DD64C6B7E1375A9C488942CA7 /* Pods-JXPagingView_Example */ = {
+		757E0F1F68149CCA02DFBA30F14F3BB6 /* Pod */ = {
 			isa = PBXGroup;
 			children = (
-				8F1AF153133A27EC334AA31A75DB205C /* Pods-JXPagingView_Example.modulemap */,
-				EFB20CCE768593A6384ABB4E08D48F8D /* Pods-JXPagingView_Example-acknowledgements.markdown */,
-				B58D2F503972676EB36B8D6EFF900E85 /* Pods-JXPagingView_Example-acknowledgements.plist */,
-				FF32520115F50868F38E7D62FC048DC5 /* Pods-JXPagingView_Example-dummy.m */,
-				A89BEDFF30D0D5B4F9F23601BD460137 /* Pods-JXPagingView_Example-frameworks.sh */,
-				2487F959D7E48B722AAC00DC0BA48930 /* Pods-JXPagingView_Example-Info.plist */,
-				3D686DBF273AABEA045528AF8D0E59B5 /* Pods-JXPagingView_Example-umbrella.h */,
-				6ED2FAC035624833E4EA8AFEA4F51F5E /* Pods-JXPagingView_Example.debug.xcconfig */,
-				08E78C9D86962807CD0DFCC5D6022AD1 /* Pods-JXPagingView_Example.release.xcconfig */,
+				679B598BA156262155264183F8979FE8 /* JXPagingView.podspec */,
+				3A1C10A923210E2792EE0045174CC1FD /* LICENSE */,
+				0CA3A92524DE28C1C61F7C39DF6F8987 /* README.md */,
 			);
-			name = "Pods-JXPagingView_Example";
-			path = "Target Support Files/Pods-JXPagingView_Example";
+			name = Pod;
 			sourceTree = "<group>";
 		};
 		7AECBA61365544F357B06DE1C8710425 /* iOS */ = {
@@ -187,82 +169,12 @@
 			name = iOS;
 			sourceTree = "<group>";
 		};
-		8573B6695B4A80494B47C23D05414481 /* Pager */ = {
+		9DEF5DC43F7BFE12D8002E727A096C40 /* JXPagingView */ = {
 			isa = PBXGroup;
 			children = (
-				0D74B4698D690EAAD719569C17924A1C /* JXPagerListContainerView.m */,
-				057F5962CF352EAEA3D8EBA2540F3EAB /* JXPagerListRefreshView.m */,
-				4E6095080CE6C0E17B0806651A60666B /* JXPagerMainTableView.m */,
-				9D5B5783716855443A0AF4A58CDC86FE /* JXPagerSmoothView.m */,
-				E3816D0218A194D4E9CAA9841FC6C5AD /* JXPagerView.m */,
-				C8898F3A9F69709D14EC286DD4FF8122 /* JXRTLFlowLayout.m */,
-				D5F5C4B42232F06FED8F9FE5BAA7EACB /* include */,
-			);
-			name = Pager;
-			sourceTree = "<group>";
-		};
-		92B93F5E87BA2584F311D3D80E5F3678 /* Support Files */ = {
-			isa = PBXGroup;
-			children = (
-				D75CD5FCD96A3E2097FE7BFCE212D9AC /* JXPagingView.modulemap */,
-				B8BAAF86DA04EA8648B09BE1B50BA459 /* JXPagingView-dummy.m */,
-				C2ACCED6B0AFB2F3015236EF7E36033F /* JXPagingView-Info.plist */,
-				72D1FF4B93C7B9713C81F6A6A5B6796B /* JXPagingView-prefix.pch */,
-				5EDBF174DF60FEE185D202329A68F563 /* JXPagingView-umbrella.h */,
-				14A37CC62D000BF54B7CBC72D95D42BB /* JXPagingView.debug.xcconfig */,
-				8C31C02F55EFABEFE44A4454804D5CCC /* JXPagingView.release.xcconfig */,
-				4E4F24C0734EB4F2BE90533CC8A878EB /* ResourceBundle-JXPagingView-JXPagingView-Info.plist */,
-			);
-			name = "Support Files";
-			path = "Example/Pods/Target Support Files/JXPagingView";
-			sourceTree = "<group>";
-		};
-		ABF6323F3C4ABFA5E0B55C8F2F4A421F /* JXPagingView */ = {
-			isa = PBXGroup;
-			children = (
-				90CB74C14FAA43A0E91AE62885171919 /* JXPagerListContainerView.h */,
-				3FC2ADD89F71D5D5A8CD4C83F0022AA7 /* JXPagerListRefreshView.h */,
-				DBE91362C74AAA02D16EAA136EDAC5DE /* JXPagerMainTableView.h */,
-				6478F4D62030FC4791EA4DCC3B7DC05E /* JXPagerSmoothView.h */,
-				9AFB310BF8853311F17A2BC7E24E4CFE /* JXPagerView.h */,
-				CF9D3016DAA391678BAC1FFC8F0638D0 /* JXRTLFlowLayout.h */,
-			);
-			name = JXPagingView;
-			path = JXPagingView;
-			sourceTree = "<group>";
-		};
-		AF740D45CA5A21BEFDBD146E80285DD9 /* Development Pods */ = {
-			isa = PBXGroup;
-			children = (
-				C3E93045F736017751A4E3DD1475B1B1 /* JXPagingView */,
-			);
-			name = "Development Pods";
-			sourceTree = "<group>";
-		};
-		B78CA18C5FE01F111741BCD511235E6F /* Pods-JXPagingView_Example-JXPagingView_Tests */ = {
-			isa = PBXGroup;
-			children = (
-				2DF89008C8A5463C7C3673EC3F503077 /* Pods-JXPagingView_Example-JXPagingView_Tests.modulemap */,
-				080C283A58354FC825EBA46A7F18CAAA /* Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.markdown */,
-				34A648012329652074C2AEE61F1D2566 /* Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.plist */,
-				8D77C0AE929A336F5B0639444DFC1719 /* Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m */,
-				2FEA19F8FC165CC9026857798B747349 /* Pods-JXPagingView_Example-JXPagingView_Tests-frameworks.sh */,
-				B4ED01F4A1B40CC780B465D8FBFF4C68 /* Pods-JXPagingView_Example-JXPagingView_Tests-Info.plist */,
-				1F3470CF2410EA9BDB98A7C1CBFCBBF6 /* Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h */,
-				0EC506F7C289B450A8376E90A6C3149B /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */,
-				87BD1AD05871A96A1CF90C49FBCA2DD0 /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */,
-			);
-			name = "Pods-JXPagingView_Example-JXPagingView_Tests";
-			path = "Target Support Files/Pods-JXPagingView_Example-JXPagingView_Tests";
-			sourceTree = "<group>";
-		};
-		C3E93045F736017751A4E3DD1475B1B1 /* JXPagingView */ = {
-			isa = PBXGroup;
-			children = (
-				EB42D3951CC2C908ABE3F12CFF1C46C1 /* PrivacyInfo.xcprivacy */,
-				8573B6695B4A80494B47C23D05414481 /* Pager */,
-				FCCB6E0B52A019EEF5C4E5AA2D0611B9 /* Pod */,
-				92B93F5E87BA2584F311D3D80E5F3678 /* Support Files */,
+				D99ECC9CB75ACAE5233895183AA3AC9A /* PrivacyInfo.xcprivacy */,
+				757E0F1F68149CCA02DFBA30F14F3BB6 /* Pod */,
+				4D620C98830CC201C1001914C12A242F /* Support Files */,
 			);
 			name = JXPagingView;
 			path = ../..;
@@ -272,9 +184,9 @@
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				AF740D45CA5A21BEFDBD146E80285DD9 /* Development Pods */,
+				3CA85D2A84A56C141236CE05C83B4B99 /* Development Pods */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
-				2C87A0999BD021880663C74D9E9CE8B7 /* Products */,
+				64353DA90E834FE7CFEA84AF26AF7A16 /* Products */,
 				2A11A94F387F1B04B52FD221222FB436 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
@@ -287,23 +199,38 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		D5F5C4B42232F06FED8F9FE5BAA7EACB /* include */ = {
+		E995A544E78C51908918712FCB6A663C /* Pods-JXPagingView_Example-JXPagingView_Tests */ = {
 			isa = PBXGroup;
 			children = (
-				ABF6323F3C4ABFA5E0B55C8F2F4A421F /* JXPagingView */,
+				F76835049007CC5B229D833C18C0E7F1 /* Pods-JXPagingView_Example-JXPagingView_Tests.modulemap */,
+				95561E113CCD3D8BCCFC01E7BAFD695B /* Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.markdown */,
+				5E796A4FAC10EBF447A9D82850519A2D /* Pods-JXPagingView_Example-JXPagingView_Tests-acknowledgements.plist */,
+				2765B041A284E1A3878A4B357ACAFDB6 /* Pods-JXPagingView_Example-JXPagingView_Tests-dummy.m */,
+				9DD856CBD993C3DD003F81B7BBF66C07 /* Pods-JXPagingView_Example-JXPagingView_Tests-Info.plist */,
+				528F0708E9E7EE8A8914BC4542E9E46B /* Pods-JXPagingView_Example-JXPagingView_Tests-resources.sh */,
+				B607C904531BAD9C7422774C717C1360 /* Pods-JXPagingView_Example-JXPagingView_Tests-umbrella.h */,
+				763A74816707F1F853CB2EEB5D5C1668 /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */,
+				875328F4360DC5C7EAC152BEA308FF01 /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */,
 			);
-			name = include;
-			path = JXPagingView/Classes/Source/JXPagerView/include;
+			name = "Pods-JXPagingView_Example-JXPagingView_Tests";
+			path = "Target Support Files/Pods-JXPagingView_Example-JXPagingView_Tests";
 			sourceTree = "<group>";
 		};
-		FCCB6E0B52A019EEF5C4E5AA2D0611B9 /* Pod */ = {
+		FA61FCD6CE62BF9566010971962F5E0D /* Pods-JXPagingView_Example */ = {
 			isa = PBXGroup;
 			children = (
-				A555CAFF168247B880EB7F6D5B58FBD7 /* JXPagingView.podspec */,
-				C658D004C695213DBBF98397ED595EDE /* LICENSE */,
-				C7199574E0EAF8D2EED938F02750FBD7 /* README.md */,
+				A8C9D8E7F929DB383A614B737E3F473C /* Pods-JXPagingView_Example.modulemap */,
+				7ACC95401EABAED5A6694969B3DEA70B /* Pods-JXPagingView_Example-acknowledgements.markdown */,
+				E08242809128B1CF8CB24BEF64CF36DE /* Pods-JXPagingView_Example-acknowledgements.plist */,
+				EA3B9AC3B24C3C9BDE4813E39F12D68C /* Pods-JXPagingView_Example-dummy.m */,
+				A4EA98D816B7FA0402E4FFA471120F24 /* Pods-JXPagingView_Example-Info.plist */,
+				4994199C7A92765F3A7B46B440C1D4E5 /* Pods-JXPagingView_Example-resources.sh */,
+				496E0382B0A14F2F2D613259BCF12D3D /* Pods-JXPagingView_Example-umbrella.h */,
+				B3E84E59B945A4157A2585CEFF75F6ED /* Pods-JXPagingView_Example.debug.xcconfig */,
+				5782190C9BE9C02AD564610FD1809E52 /* Pods-JXPagingView_Example.release.xcconfig */,
 			);
-			name = Pod;
+			name = "Pods-JXPagingView_Example";
+			path = "Target Support Files/Pods-JXPagingView_Example";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -314,20 +241,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				FB70409988E0A2FF22A5B623CEA3BE50 /* Pods-JXPagingView_Example-umbrella.h in Headers */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		74DA417604EDB72048F93D49049E36D3 /* Headers */ = {
-			isa = PBXHeadersBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				96F25053834B0C7523598CA45BE4FA7F /* JXPagerListContainerView.h in Headers */,
-				9928300D529DF1AB079489C8AC181F36 /* JXPagerListRefreshView.h in Headers */,
-				EA942EB55A3ABEECB64F014B293C2416 /* JXPagerMainTableView.h in Headers */,
-				A585104628F537DC7B55E19963CFB637 /* JXPagerSmoothView.h in Headers */,
-				B3CCB2289F63AC048E027A98DEC84D97 /* JXPagerView.h in Headers */,
-				569EC95E6C74C054B7B7F68179ADA7A4 /* JXPagingView-umbrella.h in Headers */,
-				5EC3F585143AFE3563BC00A944931575 /* JXRTLFlowLayout.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -354,7 +267,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				49C38A4FA5CC254AD998096519B31102 /* PBXTargetDependency */,
+				14C1F46F79449BEAE94B54F0805C0262 /* PBXTargetDependency */,
 			);
 			name = "Pods-JXPagingView_Example";
 			productName = Pods_JXPagingView_Example;
@@ -373,7 +286,7 @@
 			buildRules = (
 			);
 			dependencies = (
-				E7A52553CC3B770F4E03CDC1FA16C8FD /* PBXTargetDependency */,
+				03E5409A36205C73574E886E721D38E0 /* PBXTargetDependency */,
 			);
 			name = "Pods-JXPagingView_Example-JXPagingView_Tests";
 			productName = Pods_JXPagingView_Example_JXPagingView_Tests;
@@ -382,11 +295,11 @@
 		};
 		B2B2AD5303610D8EBEA025B2660C8EC5 /* JXPagingView-JXPagingView */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9166CA3675E02EA67FE3CED2CB1E9812 /* Build configuration list for PBXNativeTarget "JXPagingView-JXPagingView" */;
+			buildConfigurationList = B2C1628F9F126B6A179FC748757C1A02 /* Build configuration list for PBXNativeTarget "JXPagingView-JXPagingView" */;
 			buildPhases = (
-				320FAB9DC2E43B5392ECF3017693F806 /* Sources */,
-				8852935D59483F0A20CE85EFE967BDC3 /* Frameworks */,
-				9AEB42E4B35419893431B11C2BEF10CC /* Resources */,
+				926788EC46D699688EDF24411BEABB80 /* Sources */,
+				D5336F36F391D6C86607377CC5D84B24 /* Frameworks */,
+				D85A74AD4BA8AB7AA3F8BC497236429C /* Resources */,
 			);
 			buildRules = (
 			);
@@ -396,25 +309,6 @@
 			productName = JXPagingView;
 			productReference = 7EB20B4E68CCB69F85E7D08B7F8463D6 /* JXPagingView-JXPagingView */;
 			productType = "com.apple.product-type.bundle";
-		};
-		C4E1020AF425614337737213AA26DBD5 /* JXPagingView */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = B22820C1AAAABDBFF7A3BAFDCE2725A0 /* Build configuration list for PBXNativeTarget "JXPagingView" */;
-			buildPhases = (
-				74DA417604EDB72048F93D49049E36D3 /* Headers */,
-				B2B9A28F8D291F325CFDB8D97ED11856 /* Sources */,
-				42B489979F1985568CB2141ACFB447CA /* Frameworks */,
-				10571A50FEA95D9B1E470668E6ED6A8F /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				91FE10C52A77C3BC94CFBC345D5369EB /* PBXTargetDependency */,
-			);
-			name = JXPagingView;
-			productName = JXPagingView;
-			productReference = 2F4A1CCB21DB7EA5A2ACEB11E374FBCA /* JXPagingView */;
-			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
 
@@ -436,7 +330,7 @@
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
 			minimizedProjectReferenceProxies = 0;
 			preferredProjectObjectVersion = 100;
-			productRefGroup = 2C87A0999BD021880663C74D9E9CE8B7 /* Products */;
+			productRefGroup = 64353DA90E834FE7CFEA84AF26AF7A16 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -449,14 +343,6 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		10571A50FEA95D9B1E470668E6ED6A8F /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				B0E35CAF70A05E2255FD357D748180AF /* JXPagingView-JXPagingView in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		5775F3F7AF1845926D159EADD22CD942 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -471,24 +357,17 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9AEB42E4B35419893431B11C2BEF10CC /* Resources */ = {
+		D85A74AD4BA8AB7AA3F8BC497236429C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2F4C7420616D872D94522309624BD61E /* PrivacyInfo.xcprivacy in Resources */,
+				7CB4FAE15547683CFA4C4614DCAE733C /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		320FAB9DC2E43B5392ECF3017693F806 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		6EE8924E938954C2C98CDE09AB639F6A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -497,17 +376,10 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		B2B9A28F8D291F325CFDB8D97ED11856 /* Sources */ = {
+		926788EC46D699688EDF24411BEABB80 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4C097506CCC0EF621B19CFFA57AAFE85 /* JXPagerListContainerView.m in Sources */,
-				A27AE9F780B0BC0F1A24B2A1F0490962 /* JXPagerListRefreshView.m in Sources */,
-				3232DBBA8C8EA5A77660CC201D8B9F8D /* JXPagerMainTableView.m in Sources */,
-				2763FA6606C5FBE48C7840AD4D465213 /* JXPagerSmoothView.m in Sources */,
-				6C4DF8C12BAC6323CA61FB79E77C4F87 /* JXPagerView.m in Sources */,
-				CB0F09CA412EF1085147A97297E527FC /* JXPagingView-dummy.m in Sources */,
-				210FEC61FCF91CC4839A443DAD5C7AAF /* JXRTLFlowLayout.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -522,67 +394,47 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		49C38A4FA5CC254AD998096519B31102 /* PBXTargetDependency */ = {
+		03E5409A36205C73574E886E721D38E0 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = JXPagingView;
 			target = C4E1020AF425614337737213AA26DBD5 /* JXPagingView */;
-			targetProxy = 6B32FFD8563053F8F5D959E69F10E740 /* PBXContainerItemProxy */;
+			targetProxy = C6662C956F9FF24CC095B91E434BECB7 /* PBXContainerItemProxy */;
 		};
-		91FE10C52A77C3BC94CFBC345D5369EB /* PBXTargetDependency */ = {
+		14C1F46F79449BEAE94B54F0805C0262 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = JXPagingView;
+			target = C4E1020AF425614337737213AA26DBD5 /* JXPagingView */;
+			targetProxy = C74BB1B3C9B6CBEEE15858DF01F4A56B /* PBXContainerItemProxy */;
+		};
+		DB2629B6493CE53718FBAB12C775BA1F /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "JXPagingView-JXPagingView";
 			target = B2B2AD5303610D8EBEA025B2660C8EC5 /* JXPagingView-JXPagingView */;
-			targetProxy = F239C4476D08855710726E4FE91CF8A9 /* PBXContainerItemProxy */;
-		};
-		E7A52553CC3B770F4E03CDC1FA16C8FD /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = JXPagingView;
-			target = C4E1020AF425614337737213AA26DBD5 /* JXPagingView */;
-			targetProxy = B17CD0085D263846472B09DCE2D45B76 /* PBXContainerItemProxy */;
+			targetProxy = 0B3BA191F49C326401A5EF82D3E34B53 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		082149D11B4B572935F715E8EA16B376 /* Release */ = {
+		295AC4108461CBEFB1E155393FAD3E9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8C31C02F55EFABEFE44A4454804D5CCC /* JXPagingView.release.xcconfig */;
+			baseConfigurationReference = 7D99E1A4AFC84A4944CBF5C0E4F6CEB2 /* JXPagingView.release.xcconfig */;
 			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/JXPagingView/JXPagingView-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/JXPagingView/JXPagingView-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/JXPagingView";
+				IBSC_MODULE = JXPagingView;
+				INFOPLIST_FILE = "Target Support Files/JXPagingView/ResourceBundle-JXPagingView-JXPagingView-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/JXPagingView/JXPagingView.modulemap";
-				PRODUCT_MODULE_NAME = JXPagingView;
 				PRODUCT_NAME = JXPagingView;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
+				WRAPPER_EXTENSION = bundle;
 			};
 			name = Release;
 		};
 		35B7248AAF3DED7B1EA8AB679028C948 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6ED2FAC035624833E4EA8AFEA4F51F5E /* Pods-JXPagingView_Example.debug.xcconfig */;
+			baseConfigurationReference = B3E84E59B945A4157A2585CEFF75F6ED /* Pods-JXPagingView_Example.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
@@ -618,7 +470,7 @@
 		};
 		5DB8A55E94568541BBF40EDDFB9383EE /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 0EC506F7C289B450A8376E90A6C3149B /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */;
+			baseConfigurationReference = 763A74816707F1F853CB2EEB5D5C1668 /* Pods-JXPagingView_Example-JXPagingView_Tests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
@@ -652,58 +504,38 @@
 			};
 			name = Debug;
 		};
-		6F21CE8309AF16CBCBF420ACF5A1A47C /* Release */ = {
+		623441BEF2A2D2088A41F37C1F323861 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8C31C02F55EFABEFE44A4454804D5CCC /* JXPagingView.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/JXPagingView";
-				IBSC_MODULE = JXPagingView;
-				INFOPLIST_FILE = "Target Support Files/JXPagingView/ResourceBundle-JXPagingView-JXPagingView-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_NAME = JXPagingView;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Release;
-		};
-		90B5EBA6A53171960E3C7B5FE5F4D9FC /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 14A37CC62D000BF54B7CBC72D95D42BB /* JXPagingView.debug.xcconfig */;
+			baseConfigurationReference = 30064883EA00551EE7BBDA4C43F09A91 /* JXPagingView.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/JXPagingView/JXPagingView-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/JXPagingView/JXPagingView-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/JXPagingView/JXPagingView.modulemap";
-				PRODUCT_MODULE_NAME = JXPagingView;
-				PRODUCT_NAME = JXPagingView;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
 			};
 			name = Debug;
+		};
+		70C17245D54B65111E545CD290BBBC06 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7D99E1A4AFC84A4944CBF5C0E4F6CEB2 /* JXPagingView.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
 		};
 		90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -771,23 +603,6 @@
 			};
 			name = Debug;
 		};
-		933DD04582E8CEA9AA7ABD01C92D6634 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 14A37CC62D000BF54B7CBC72D95D42BB /* JXPagingView.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/JXPagingView";
-				IBSC_MODULE = JXPagingView;
-				INFOPLIST_FILE = "Target Support Files/JXPagingView/ResourceBundle-JXPagingView-JXPagingView-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_NAME = JXPagingView;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Debug;
-		};
 		9553C89E183877A5CB2F3C6801BEC129 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -852,7 +667,7 @@
 		};
 		A66AA1ACB7A055DDC1AD7EED7C0BDFA5 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 08E78C9D86962807CD0DFCC5D6022AD1 /* Pods-JXPagingView_Example.release.xcconfig */;
+			baseConfigurationReference = 5782190C9BE9C02AD564610FD1809E52 /* Pods-JXPagingView_Example.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
@@ -887,9 +702,26 @@
 			};
 			name = Release;
 		};
+		B2D98E58A85CAC12457110DEF4EE9A59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 30064883EA00551EE7BBDA4C43F09A91 /* JXPagingView.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/JXPagingView";
+				IBSC_MODULE = JXPagingView;
+				INFOPLIST_FILE = "Target Support Files/JXPagingView/ResourceBundle-JXPagingView-JXPagingView-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_NAME = JXPagingView;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
 		E2B687B84572E767C9414EF0550F68A9 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 87BD1AD05871A96A1CF90C49FBCA2DD0 /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */;
+			baseConfigurationReference = 875328F4360DC5C7EAC152BEA308FF01 /* Pods-JXPagingView_Example-JXPagingView_Tests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
@@ -936,20 +768,20 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		57A18420EBC4E1AA6AB2329F2889AE8F /* Build configuration list for PBXAggregateTarget "JXPagingView" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				623441BEF2A2D2088A41F37C1F323861 /* Debug */,
+				70C17245D54B65111E545CD290BBBC06 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		8B495FC9687925FF6ED9D12D16384E69 /* Build configuration list for PBXNativeTarget "Pods-JXPagingView_Example-JXPagingView_Tests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5DB8A55E94568541BBF40EDDFB9383EE /* Debug */,
 				E2B687B84572E767C9414EF0550F68A9 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		9166CA3675E02EA67FE3CED2CB1E9812 /* Build configuration list for PBXNativeTarget "JXPagingView-JXPagingView" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				933DD04582E8CEA9AA7ABD01C92D6634 /* Debug */,
-				6F21CE8309AF16CBCBF420ACF5A1A47C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -963,11 +795,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		B22820C1AAAABDBFF7A3BAFDCE2725A0 /* Build configuration list for PBXNativeTarget "JXPagingView" */ = {
+		B2C1628F9F126B6A179FC748757C1A02 /* Build configuration list for PBXNativeTarget "JXPagingView-JXPagingView" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				90B5EBA6A53171960E3C7B5FE5F4D9FC /* Debug */,
-				082149D11B4B572935F715E8EA16B376 /* Release */,
+				B2D98E58A85CAC12457110DEF4EE9A59 /* Debug */,
+				295AC4108461CBEFB1E155393FAD3E9A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

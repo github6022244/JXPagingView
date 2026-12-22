@@ -1,9 +1,7 @@
 PODS:
-  - JXPagingView (2.1.3):
-    - JXPagingView/Pager (= 2.1.3)
-    - JXPagingView/Paging (= 2.1.3)
-  - JXPagingView/Pager (2.1.3)
-  - JXPagingView/Paging (2.1.3)
+  - JXPagingView (2.1.4):
+    - JXPagingView/Pager (= 2.1.4)
+  - JXPagingView/Pager (2.1.4)
 
 DEPENDENCIES:
   - JXPagingView (from `../`)
@@ -13,7 +11,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  JXPagingView: 91a11f6dab5166185cd4f09d98c18dc677447269
+  JXPagingView: 8a09f33003e3f6071f7a4bd94a31f9fa4b4a4ca3
 
 PODFILE CHECKSUM: 9230181e04795b4ba6ead4ce65661a6cd8c5fdc9
 

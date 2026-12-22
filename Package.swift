@@ -21,14 +21,13 @@ let package = Package(
             dependencies: [
                 .product(name: "JXCategoryView", package: "JXCategoryView")
             ],
-            path: "JXPagingView/Classes/Source/JXPagerView",
+            path: "JXPagingView/Classes/Source",
             resources: [
                 .process("PrivacyInfo.xcprivacy")
             ],
-            publicHeadersPath: "include",
+            publicHeadersPath: ".",
             cSettings: [
-                .headerSearchPath("include"),
-                .headerSearchPath("include/JXPagingView")
+                .headerSearchPath(".")
             ]
         )
     ]

@@ -1,0 +1,27 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "jxcategoryview",
+          "kind" : "fileSystem",
+          "location" : "/Users/GG/Desktop/Work/iOS/DevToolkit/JXCategoryView",
+          "name" : "JXCategoryView"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/GG/Desktop/Work/iOS/DevToolkit/JXCategoryView"
+        },
+        "subpath" : "jxcategoryview"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

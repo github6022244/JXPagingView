@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'JXPagingView'
-  s.version          = '2.1.4'
+  s.version          = '2.1.5'
   s.summary          = 'GGPodSpecs 上的 JXPagingView'
   s.description      = <<-DESC
 GGPodSpecs 上的 JXPagingView,原仓库地址:https://github.com/pujiaxin33/JXPagingView,代码版本:2.1.3
