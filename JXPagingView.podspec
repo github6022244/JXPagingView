@@ -15,20 +15,10 @@ GGPodSpecs 上的 JXPagingView,原仓库地址:https://github.com/pujiaxin33/JXP
   s.swift_versions   = ['4.2', '5.0']
   s.requires_arc     = true
 
-  # 不设 default_subspecs 时，CocoaPods 默认会安装所有 subspec
-  # 如需指定默认只装某个，可取消下面这行注释
-  # s.default_subspecs = 'Paging'
-  
   s.resource_bundles = {
     'JXPagingView' => ['JXPagingView/Classes/Source/PrivacyInfo.xcprivacy']
   }
 
-  s.subspec 'Pager' do |pager|
-    pager.source_files = 'JXPagingView/Classes/Source/JXPagerView/**/*.{h,m}'
-  end
-
-  # swift 版,已移除
-#  s.subspec 'Paging' do |paging|
-#    paging.source_files = 'JXPagingView/Classes/Source/JXPagingView/**/*.swift'
-#  end
+  # 全部文件已经平铺，直接顶层指定source_files，删除subspec
+  s.source_files = 'JXPagingView/Classes/Source/**/*.{h,m}'
 end

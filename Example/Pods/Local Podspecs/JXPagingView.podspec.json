@@ -1,6 +1,6 @@
 {
   "name": "JXPagingView",
-  "version": "2.1.4",
+  "version": "2.1.5",
   "summary": "GGPodSpecs 上的 JXPagingView",
   "description": "GGPodSpecs 上的 JXPagingView,原仓库地址:https://github.com/pujiaxin33/JXPagingView,代码版本:2.1.3",
   "homepage": "https://github.com/github6022244/JXPagingView.git",
@@ -13,7 +13,7 @@
   },
   "source": {
     "git": "https://github.com/github6022244/JXPagingView.git",
-    "tag": "2.1.4"
+    "tag": "2.1.5"
   },
   "platforms": {
     "ios": "15.0"
@@ -28,11 +28,6 @@
       "JXPagingView/Classes/Source/PrivacyInfo.xcprivacy"
     ]
   },
-  "subspecs": [
-    {
-      "name": "Pager",
-      "source_files": "JXPagingView/Classes/Source/JXPagerView/**/*.{h,m}"
-    }
-  ],
+  "source_files": "JXPagingView/Classes/Source/**/*.{h,m}",
   "swift_version": "5.0"
 }
